@@ -1,0 +1,13 @@
+# Minimal Supabase CLI config. Run `supabase init` to regenerate the full file.
+project_id = "expense-tracker"
+
+[db]
+major_version = 15
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+enabled = true
+# Auth is the source of truth for users; public.profiles mirrors auth.users.
